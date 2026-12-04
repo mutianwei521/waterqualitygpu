@@ -4,7 +4,7 @@
 
 | Date | Release |
 |---|---|
-| 2026-12-01 | The research has been accepted by npj Clean water (nature portfolio) |
+| 2026-12-01 | The research has been accepted by npj Clean Water (nature portfolio) |
 | 2026-09-16 | First release: code and results of the original submission |
 | 2026-10-25 | Update: revision analyses requested by the reviewers (see [Revision analyses](#revision-analyses-october-2026)) |
 
@@ -204,7 +204,7 @@ the same experiments (the shipped `final_5090/` runs are the ones the paper repo
 
 Mu, T.; Wang, Y.; Yuan, M.; Luo, Q.; Xiao, M.; Wang, W.; Li, J.; Huang, M. Exact Model Gradients
 for Chlorine Management and Contamination Source Identification in Drinking Water Distribution
-Networks. Preprint, 2026.
+Networks. npj Clean Water, 2026.
 
 ## License
 
@@ -218,6 +218,7 @@ MIT, see [LICENSE](LICENSE). EPANET and the benchmark networks keep their own li
 
 | 日期 | 内容 |
 |---|---|
+| 2026-12-01 | 该研究已经被npj Clean Water（自然旗下期刊）录用 |
 | 2026-09-16 | 首次发布：原稿的代码与结果 |
 | 2026-10-25 | 更新：按审稿意见新增的返修分析（见上方英文部分的 Revision analyses） |
 
