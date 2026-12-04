@@ -4,6 +4,7 @@
 
 | Date | Release |
 |---|---|
+| 2026-12-01 | The research has been accepted by npj Clean water (nature portfolio) |
 | 2026-09-16 | First release: code and results of the original submission |
 | 2026-10-25 | Update: revision analyses requested by the reviewers (see [Revision analyses](#revision-analyses-october-2026)) |
 
