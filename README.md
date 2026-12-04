@@ -1,4 +1,4 @@
-# waterqualitygpu
+# Water Quality Calculation for GPU Acceleration
 
 **Update history**
 
