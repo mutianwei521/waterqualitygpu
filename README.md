@@ -204,7 +204,7 @@ the same experiments (the shipped `final_5090/` runs are the ones the paper repo
 
 Mu, T.; Wang, Y.; Yuan, M.; Luo, Q.; Xiao, M.; Wang, W.; Li, J.; Huang, M. Exact Model Gradients
 for Chlorine Management and Contamination Source Identification in Drinking Water Distribution
-Networks. npj Clean Water, 2026.
+Networks. npj Clean Water, 2026. (wait for publishing)
 
 ## License
 
